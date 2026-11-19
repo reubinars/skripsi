@@ -1,0 +1,2 @@
+# Shared dependencies only. See environments/README.md for separate framework environments.
+-r environments/requirements-common.txt

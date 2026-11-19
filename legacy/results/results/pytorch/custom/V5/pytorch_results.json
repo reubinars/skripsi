@@ -1,0 +1,2299 @@
+{
+  "framework": "pytorch",
+  "architecture": "custom",
+  "variant": "V5",
+  "config": {
+    "data_dir": "./data",
+    "output_dir": "./results/pytorch",
+    "seed": 42,
+    "repeats": 3,
+    "epochs": 15,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "sensitivity_learning_rates": [
+      0.01,
+      0.001,
+      0.0001
+    ],
+    "sensitivity_repeats": 3,
+    "num_workers": 0,
+    "warmup_train_batches": 10,
+    "warmup_inference_batches": 10,
+    "input_size": 32,
+    "architectures": [
+      "custom"
+    ],
+    "custom_variants": [
+      "V0",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7"
+    ],
+    "noise_gaussian_stds": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "noise_gaussian_blur_sigmas": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "noise_salt_pepper_probs": [
+      0.05,
+      0.1,
+      0.2
+    ]
+  },
+  "device_info": {
+    "framework": "pytorch",
+    "cuda_available": true,
+    "device": "cuda",
+    "cpu": "x86_64",
+    "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cuda_version": "12.1"
+  },
+  "parameter_count": 166986,
+  "trainable_parameter_count": 166986,
+  "total_parameter_count": 166986,
+  "estimated_model_size_mb_fp32": 0.6370010375976562,
+  "repeated_runs": [
+    {
+      "run_seed": 42,
+      "learning_rate": 0.001,
+      "test_accuracy": 99.23852848101266,
+      "test_loss": 0.03143478514979505,
+      "epoch_times": [
+        3.527720707003027,
+        3.502893952994782,
+        3.6182517929992173,
+        3.834666234004544,
+        3.6328306889990927,
+        3.598347669998475,
+        3.575138958003663,
+        3.616508288003388,
+        3.5067307930003153,
+        3.583209500000521,
+        3.5719276000018,
+        3.5926514159946237,
+        3.5474780859949533,
+        3.588087194999389,
+        3.599580939997395
+      ],
+      "total_training_time": 55.8281181429993,
+      "train_loss_history": [
+        0.45486210606180094,
+        0.1669868129654236,
+        0.1243003452885278,
+        0.10299163450314817,
+        0.0870559617801971,
+        0.0795978912509872,
+        0.067635186167734,
+        0.06153115832745605,
+        0.05759301048734389,
+        0.052762621341679264,
+        0.047678386402190596,
+        0.04757765822732706,
+        0.04217485926926171,
+        0.04053986623388896,
+        0.03898316509723752
+      ],
+      "val_accuracy_history": [
+        97.48527750055841,
+        98.33539140985367,
+        98.58710106382979,
+        98.60134885666218,
+        98.88630319148936,
+        99.08577127659575,
+        99.05252659574468,
+        99.03590425531915,
+        99.05015204815155,
+        99.01928191489361,
+        99.08577127659575,
+        98.93617021276596,
+        99.05252659574468,
+        99.05252659574468,
+        98.95279255319149
+      ],
+      "memory_profile": [
+        {
+          "stage": "training_start",
+          "timestamp": 41162.376090944,
+          "rss_mb": 1666.25390625,
+          "device": "cuda",
+          "cuda_allocated_mb": 64.638671875,
+          "cuda_reserved_mb": 100.0,
+          "cuda_active_mb": 64.638671875,
+          "cuda_inactive_split_mb": 1.361328125,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.01361328125,
+          "cuda_peak_allocated_mb": 93.263671875,
+          "cuda_peak_reserved_mb": 100.0
+        },
+        {
+          "stage": "after_epoch_1",
+          "timestamp": 41166.031778646,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_2",
+          "timestamp": 41169.657653246,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_3",
+          "timestamp": 41173.426213367,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_4",
+          "timestamp": 41177.380053693,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_5",
+          "timestamp": 41181.147841845,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_6",
+          "timestamp": 41184.8723986,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_7",
+          "timestamp": 41188.572668485,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_8",
+          "timestamp": 41192.310965964,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_9",
+          "timestamp": 41195.941336518,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_10",
+          "timestamp": 41199.643303011,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_11",
+          "timestamp": 41203.344378489,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_12",
+          "timestamp": 41207.048251751,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_13",
+          "timestamp": 41210.72007111,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_14",
+          "timestamp": 41214.476522323,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_15",
+          "timestamp": 41218.204837191,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_test_evaluation",
+          "timestamp": 41218.416269333,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "inference_start",
+          "timestamp": 41218.425749685,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_inference_warmup",
+          "timestamp": 41218.441291672,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_inference_timing",
+          "timestamp": 41218.585660274,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 67.0625,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 67.0625,
+          "cuda_inactive_split_mb": 0.9375,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.007684426229508197,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_inference_measurement",
+          "timestamp": 41218.586504402,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        }
+      ],
+      "activation_breakdown": {
+        "total_activation_mb": 24.0517578125,
+        "layer_breakdown": [
+          {
+            "layer": "conv1",
+            "module_type": "Conv2d",
+            "shape": [
+              128,
+              32,
+              30,
+              30
+            ],
+            "bytes": 14745600,
+            "mb": 14.0625
+          },
+          {
+            "layer": "pool",
+            "module_type": "MaxPool2d",
+            "shape": [
+              128,
+              32,
+              15,
+              15
+            ],
+            "bytes": 3686400,
+            "mb": 3.515625
+          },
+          {
+            "layer": "conv2",
+            "module_type": "Conv2d",
+            "shape": [
+              128,
+              64,
+              13,
+              13
+            ],
+            "bytes": 5537792,
+            "mb": 5.28125
+          },
+          {
+            "layer": "pool",
+            "module_type": "MaxPool2d",
+            "shape": [
+              128,
+              64,
+              6,
+              6
+            ],
+            "bytes": 1179648,
+            "mb": 1.125
+          },
+          {
+            "layer": "fc1",
+            "module_type": "Linear",
+            "shape": [
+              128,
+              64
+            ],
+            "bytes": 32768,
+            "mb": 0.03125
+          },
+          {
+            "layer": "dropout",
+            "module_type": "Dropout",
+            "shape": [
+              128,
+              64
+            ],
+            "bytes": 32768,
+            "mb": 0.03125
+          },
+          {
+            "layer": "fc2",
+            "module_type": "Linear",
+            "shape": [
+              128,
+              10
+            ],
+            "bytes": 5120,
+            "mb": 0.0048828125
+          }
+        ],
+        "type_breakdown_mb": {
+          "Conv2d": 19.34375,
+          "MaxPool2d": 4.640625,
+          "Linear": 0.0361328125,
+          "Dropout": 0.03125
+        }
+      },
+      "inference_ms_per_image": 0.014380527200410142,
+      "epoch_reach_98": 2,
+      "epoch_reach_99": 6,
+      "loss_decay_rate": 0.016014153728477833,
+      "peak_memory_mb": 110.99072265625,
+      "memory_type": "gpu",
+      "confusion_matrix": [
+        [
+          978,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1132,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          1019,
+          0,
+          1,
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1002,
+          0,
+          3,
+          0,
+          4,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          981,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          6,
+          0,
+          883,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          2,
+          0,
+          0,
+          2,
+          3,
+          944,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1022,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          3,
+          0,
+          0,
+          1,
+          964,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          3,
+          2,
+          0,
+          3,
+          2,
+          998
+        ]
+      ],
+      "per_class_accuracy": [
+        99.79591836734694,
+        99.73568281938327,
+        98.74031007751938,
+        99.20792079207921,
+        99.89816700610999,
+        98.99103139013454,
+        98.53862212943632,
+        99.41634241245137,
+        98.97330595482546,
+        98.90981169474728
+      ],
+      "classification_metrics": {
+        "precision_per_class": [
+          0.9878787878787879,
+          0.9938542581211589,
+          0.9980411361410382,
+          0.9930624380574826,
+          0.9889112903225806,
+          0.9910213243546577,
+          0.9978858350951374,
+          0.983638113570741,
+          0.9927909371781668,
+          0.9960079840319361
+        ],
+        "recall_per_class": [
+          0.9979591836734694,
+          0.9973568281938326,
+          0.9874031007751938,
+          0.9920792079207921,
+          0.9989816700610998,
+          0.9899103139013453,
+          0.9853862212943633,
+          0.9941634241245136,
+          0.9897330595482546,
+          0.9890981169474727
+        ],
+        "f1_per_class": [
+          0.9928934010152284,
+          0.9956024626209323,
+          0.9926936190940088,
+          0.9925705794947994,
+          0.993920972644377,
+          0.9904655075715086,
+          0.9915966386554622,
+          0.9888727624576681,
+          0.9912596401028277,
+          0.9925410243659871
+        ],
+        "support_per_class": [
+          980,
+          1135,
+          1032,
+          1010,
+          982,
+          892,
+          958,
+          1028,
+          974,
+          1009
+        ],
+        "macro_precision": 0.9923092104751687,
+        "macro_recall": 0.9922071126440338,
+        "macro_f1": 0.99224166080228,
+        "weighted_precision": 0.9923324257917086,
+        "weighted_recall": 0.9923,
+        "weighted_f1": 0.9922997618838861
+      },
+      "noise_results": {
+        "gaussian_noise": {
+          "0.1": 99.24841772151899,
+          "0.2": 99.17919303797468,
+          "0.3": 99.08030063291139
+        },
+        "gaussian_blur": {
+          "0.5": 99.12974683544304,
+          "1.0": 97.90348101265823,
+          "1.5": 92.38528481012658
+        },
+        "salt_pepper": {
+          "0.05": 98.02215189873418,
+          "0.1": 93.96756329113924,
+          "0.2": 74.25830696202532
+        }
+      },
+      "memory_cleanup_proof": {
+        "before": {
+          "stage": "cleanup_before",
+          "timestamp": 41220.492545231,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 65.72314453125,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 65.72314453125,
+          "cuda_inactive_split_mb": 0.27685546875,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.0022693071209016393,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        "after": {
+          "stage": "cleanup_after",
+          "timestamp": 41220.653176965,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 65.7216796875,
+          "cuda_reserved_mb": 66.0,
+          "cuda_active_mb": 65.7216796875,
+          "cuda_inactive_split_mb": 0.2783203125,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.004216974431818182,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        }
+      },
+      "memory_leak_detection": {
+        "detected": true,
+        "baseline_rss_mb": 1666.25390625,
+        "peak_rss_mb": 1667.01171875,
+        "cleanup_before_rss_mb": 1667.01171875,
+        "cleanup_after_rss_mb": 1667.01171875,
+        "rss_delta_mb": 0.7578125,
+        "cleanup_delta_rss_mb": 0.0,
+        "final_cuda_allocated_mb": 65.7216796875,
+        "final_cuda_reserved_mb": 66.0
+      }
+    },
+    {
+      "run_seed": 43,
+      "learning_rate": 0.001,
+      "test_accuracy": 99.27808544303798,
+      "test_loss": 0.025438054145319015,
+      "epoch_times": [
+        3.6860919909959193,
+        3.5998126929989667,
+        3.588106871000491,
+        3.604906011001731,
+        3.522571968998818,
+        3.5892389950022334,
+        3.600203253001382,
+        3.5293070870029624,
+        3.6227022300008684,
+        3.9665465119978762,
+        3.877924938999058,
+        3.60273742100253,
+        3.646088152003358,
+        3.6079138529967167,
+        3.6027288749974105
+      ],
+      "total_training_time": 56.63353829100379,
+      "train_loss_history": [
+        0.48187711374101483,
+        0.1685013771498514,
+        0.12678531122115833,
+        0.10634628517367828,
+        0.09235351409551233,
+        0.07945533121949265,
+        0.0717896458149945,
+        0.06711497402008429,
+        0.059279430959974,
+        0.05651454602354934,
+        0.049605675068158675,
+        0.045341832840250215,
+        0.04274666286073625,
+        0.039768739487596245,
+        0.03616586970816415
+      ],
+      "val_accuracy_history": [
+        97.85334353751324,
+        98.35438829787235,
+        98.53485949496006,
+        98.46837013325792,
+        98.86968085106383,
+        99.06914893617021,
+        99.00265957446808,
+        98.96941489361703,
+        99.13563829787235,
+        99.03590425531915,
+        99.10239361702128,
+        99.08577127659575,
+        99.13563829787235,
+        99.15226063829788,
+        99.08577127659575
+      ],
+      "memory_profile": [
+        {
+          "stage": "training_start",
+          "timestamp": 41221.776870056,
+          "rss_mb": 1666.25390625,
+          "device": "cuda",
+          "cuda_allocated_mb": 64.638671875,
+          "cuda_reserved_mb": 100.0,
+          "cuda_active_mb": 64.638671875,
+          "cuda_inactive_split_mb": 1.361328125,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.01361328125,
+          "cuda_peak_allocated_mb": 93.263671875,
+          "cuda_peak_reserved_mb": 100.0
+        },
+        {
+          "stage": "after_epoch_1",
+          "timestamp": 41225.586768119,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_2",
+          "timestamp": 41229.32376927,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_3",
+          "timestamp": 41233.048714267,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_4",
+          "timestamp": 41236.782317045,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_5",
+          "timestamp": 41240.427566632,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_6",
+          "timestamp": 41244.143634751,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_7",
+          "timestamp": 41247.864812027,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_8",
+          "timestamp": 41251.51303673,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_9",
+          "timestamp": 41255.253844545,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_10",
+          "timestamp": 41259.360902022,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_11",
+          "timestamp": 41263.433510585,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_12",
+          "timestamp": 41267.166054948,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_13",
+          "timestamp": 41270.965145578,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_14",
+          "timestamp": 41274.69187302,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_15",
+          "timestamp": 41278.411072514,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_test_evaluation",
+          "timestamp": 41278.62187957,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "inference_start",
+          "timestamp": 41278.631236953,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_inference_warmup",
+          "timestamp": 41278.64679587,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_inference_timing",
+          "timestamp": 41278.79682429,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 67.0625,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 67.0625,
+          "cuda_inactive_split_mb": 0.9375,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.007684426229508197,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_inference_measurement",
+          "timestamp": 41278.79767651,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        }
+      ],
+      "activation_breakdown": {
+        "total_activation_mb": 24.0517578125,
+        "layer_breakdown": [
+          {
+            "layer": "conv1",
+            "module_type": "Conv2d",
+            "shape": [
+              128,
+              32,
+              30,
+              30
+            ],
+            "bytes": 14745600,
+            "mb": 14.0625
+          },
+          {
+            "layer": "pool",
+            "module_type": "MaxPool2d",
+            "shape": [
+              128,
+              32,
+              15,
+              15
+            ],
+            "bytes": 3686400,
+            "mb": 3.515625
+          },
+          {
+            "layer": "conv2",
+            "module_type": "Conv2d",
+            "shape": [
+              128,
+              64,
+              13,
+              13
+            ],
+            "bytes": 5537792,
+            "mb": 5.28125
+          },
+          {
+            "layer": "pool",
+            "module_type": "MaxPool2d",
+            "shape": [
+              128,
+              64,
+              6,
+              6
+            ],
+            "bytes": 1179648,
+            "mb": 1.125
+          },
+          {
+            "layer": "fc1",
+            "module_type": "Linear",
+            "shape": [
+              128,
+              64
+            ],
+            "bytes": 32768,
+            "mb": 0.03125
+          },
+          {
+            "layer": "dropout",
+            "module_type": "Dropout",
+            "shape": [
+              128,
+              64
+            ],
+            "bytes": 32768,
+            "mb": 0.03125
+          },
+          {
+            "layer": "fc2",
+            "module_type": "Linear",
+            "shape": [
+              128,
+              10
+            ],
+            "bytes": 5120,
+            "mb": 0.0048828125
+          }
+        ],
+        "type_breakdown_mb": {
+          "Conv2d": 19.34375,
+          "MaxPool2d": 4.640625,
+          "Linear": 0.0361328125,
+          "Dropout": 0.03125
+        }
+      },
+      "inference_ms_per_image": 0.01495298459994956,
+      "epoch_reach_98": 2,
+      "epoch_reach_99": 6,
+      "loss_decay_rate": 0.01694007459881527,
+      "peak_memory_mb": 110.99072265625,
+      "memory_type": "gpu",
+      "confusion_matrix": [
+        [
+          976,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1131,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1028,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1008,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          979,
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          7,
+          0,
+          878,
+          1,
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          2,
+          0,
+          1,
+          1,
+          2,
+          948,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          1,
+          2,
+          0,
+          0,
+          1019,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          965,
+          4
+        ],
+        [
+          0,
+          0,
+          1,
+          3,
+          4,
+          1,
+          0,
+          4,
+          1,
+          995
+        ]
+      ],
+      "per_class_accuracy": [
+        99.59183673469387,
+        99.64757709251101,
+        99.6124031007752,
+        99.8019801980198,
+        99.69450101832994,
+        98.4304932735426,
+        98.95615866388309,
+        99.12451361867704,
+        99.07597535934292,
+        98.61248761149653
+      ],
+      "classification_metrics": {
+        "precision_per_class": [
+          0.9928789420142421,
+          0.9964757709251101,
+          0.9941972920696325,
+          0.984375,
+          0.9908906882591093,
+          0.9954648526077098,
+          0.9968454258675079,
+          0.99317738791423,
+          0.992798353909465,
+          0.9900497512437811
+        ],
+        "recall_per_class": [
+          0.9959183673469387,
+          0.9964757709251101,
+          0.9961240310077519,
+          0.998019801980198,
+          0.9969450101832994,
+          0.984304932735426,
+          0.9895615866388309,
+          0.9912451361867705,
+          0.9907597535934292,
+          0.9861248761149654
+        ],
+        "f1_per_class": [
+          0.9943963321446765,
+          0.9964757709251101,
+          0.995159728944821,
+          0.9911504424778761,
+          0.9939086294416244,
+          0.9898534385569335,
+          0.9931901519119958,
+          0.9922103213242454,
+          0.9917780061664954,
+          0.9880834160873883
+        ],
+        "support_per_class": [
+          980,
+          1135,
+          1032,
+          1010,
+          982,
+          892,
+          958,
+          1028,
+          974,
+          1009
+        ],
+        "macro_precision": 0.9927153464810787,
+        "macro_recall": 0.992547926671272,
+        "macro_f1": 0.9926206237981166,
+        "weighted_precision": 0.9927171091456035,
+        "weighted_recall": 0.9927,
+        "weighted_f1": 0.992697905467131
+      },
+      "noise_results": {
+        "gaussian_noise": {
+          "0.1": 99.30775316455696,
+          "0.2": 99.19897151898734,
+          "0.3": 99.02096518987342
+        },
+        "gaussian_blur": {
+          "0.5": 99.25830696202532,
+          "1.0": 98.21004746835443,
+          "1.5": 94.00712025316456
+        },
+        "salt_pepper": {
+          "0.05": 97.99248417721519,
+          "0.1": 93.47310126582279,
+          "0.2": 69.64003164556962
+        }
+      },
+      "memory_cleanup_proof": {
+        "before": {
+          "stage": "cleanup_before",
+          "timestamp": 41280.529983669,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 65.72314453125,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 65.72314453125,
+          "cuda_inactive_split_mb": 0.27685546875,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.0022693071209016393,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        "after": {
+          "stage": "cleanup_after",
+          "timestamp": 41280.699482684,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 65.7216796875,
+          "cuda_reserved_mb": 66.0,
+          "cuda_active_mb": 65.7216796875,
+          "cuda_inactive_split_mb": 0.2783203125,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.004216974431818182,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        }
+      },
+      "memory_leak_detection": {
+        "detected": true,
+        "baseline_rss_mb": 1666.25390625,
+        "peak_rss_mb": 1667.01171875,
+        "cleanup_before_rss_mb": 1667.01171875,
+        "cleanup_after_rss_mb": 1667.01171875,
+        "rss_delta_mb": 0.7578125,
+        "cleanup_delta_rss_mb": 0.0,
+        "final_cuda_allocated_mb": 65.7216796875,
+        "final_cuda_reserved_mb": 66.0
+      }
+    },
+    {
+      "run_seed": 44,
+      "learning_rate": 0.001,
+      "test_accuracy": 99.23852848101266,
+      "test_loss": 0.026000047378412938,
+      "epoch_times": [
+        3.546717578996322,
+        3.567639083994436,
+        3.578685606000363,
+        3.5200804020059877,
+        3.5400766609964194,
+        3.492851746996166,
+        3.4770580920012435,
+        3.493488741994952,
+        3.60545733699837,
+        3.527278891997412,
+        3.513127649006492,
+        3.587758818997827,
+        3.572393551999994,
+        3.5558965579984942,
+        3.6002456479982357
+      ],
+      "total_training_time": 55.087538964995474,
+      "train_loss_history": [
+        0.4118492978479342,
+        0.1438402757578269,
+        0.10831614171477008,
+        0.08738785030064283,
+        0.07584974236821676,
+        0.06630218670796162,
+        0.05752302442734699,
+        0.05051160461414976,
+        0.046584460544466126,
+        0.042883906064894915,
+        0.03902005306522305,
+        0.035328877354051776,
+        0.03193144019118232,
+        0.030416694029192417,
+        0.029068730203534135
+      ],
+      "val_accuracy_history": [
+        97.70374247368346,
+        98.33539140985367,
+        98.27127659574468,
+        98.26652750055841,
+        98.75332446808511,
+        98.93617021276596,
+        98.83406162261963,
+        99.08577127659575,
+        99.01928191489361,
+        98.95041800559835,
+        99.03590425531915,
+        98.85068396304516,
+        99.03590425531915,
+        99.10239361702128,
+        99.00265957446808
+      ],
+      "memory_profile": [
+        {
+          "stage": "training_start",
+          "timestamp": 41281.810861233,
+          "rss_mb": 1666.25390625,
+          "device": "cuda",
+          "cuda_allocated_mb": 64.638671875,
+          "cuda_reserved_mb": 100.0,
+          "cuda_active_mb": 64.638671875,
+          "cuda_inactive_split_mb": 1.361328125,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.01361328125,
+          "cuda_peak_allocated_mb": 93.263671875,
+          "cuda_peak_reserved_mb": 100.0
+        },
+        {
+          "stage": "after_epoch_1",
+          "timestamp": 41285.474539195,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_2",
+          "timestamp": 41289.160213086,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_3",
+          "timestamp": 41292.864313534,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_4",
+          "timestamp": 41296.50701349,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_5",
+          "timestamp": 41300.168020817,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_6",
+          "timestamp": 41303.782272768,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_7",
+          "timestamp": 41307.376105185,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_8",
+          "timestamp": 41310.993899921,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_9",
+          "timestamp": 41314.709175958,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_10",
+          "timestamp": 41318.423114806,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_11",
+          "timestamp": 41322.054174724,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_12",
+          "timestamp": 41325.78211368,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_13",
+          "timestamp": 41329.482542724,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_14",
+          "timestamp": 41333.170382567,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_epoch_15",
+          "timestamp": 41336.899490005,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_test_evaluation",
+          "timestamp": 41337.101562688,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "inference_start",
+          "timestamp": 41337.110929194,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_inference_warmup",
+          "timestamp": 41337.126062083,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_inference_timing",
+          "timestamp": 41337.260108671,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 67.0625,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 67.0625,
+          "cuda_inactive_split_mb": 0.9375,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.007684426229508197,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        {
+          "stage": "after_inference_measurement",
+          "timestamp": 41337.260920515,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 66.9990234375,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 66.9990234375,
+          "cuda_inactive_split_mb": 1.0009765625,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.008204725922131147,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        }
+      ],
+      "activation_breakdown": {
+        "total_activation_mb": 24.0517578125,
+        "layer_breakdown": [
+          {
+            "layer": "conv1",
+            "module_type": "Conv2d",
+            "shape": [
+              128,
+              32,
+              30,
+              30
+            ],
+            "bytes": 14745600,
+            "mb": 14.0625
+          },
+          {
+            "layer": "pool",
+            "module_type": "MaxPool2d",
+            "shape": [
+              128,
+              32,
+              15,
+              15
+            ],
+            "bytes": 3686400,
+            "mb": 3.515625
+          },
+          {
+            "layer": "conv2",
+            "module_type": "Conv2d",
+            "shape": [
+              128,
+              64,
+              13,
+              13
+            ],
+            "bytes": 5537792,
+            "mb": 5.28125
+          },
+          {
+            "layer": "pool",
+            "module_type": "MaxPool2d",
+            "shape": [
+              128,
+              64,
+              6,
+              6
+            ],
+            "bytes": 1179648,
+            "mb": 1.125
+          },
+          {
+            "layer": "fc1",
+            "module_type": "Linear",
+            "shape": [
+              128,
+              64
+            ],
+            "bytes": 32768,
+            "mb": 0.03125
+          },
+          {
+            "layer": "dropout",
+            "module_type": "Dropout",
+            "shape": [
+              128,
+              64
+            ],
+            "bytes": 32768,
+            "mb": 0.03125
+          },
+          {
+            "layer": "fc2",
+            "module_type": "Linear",
+            "shape": [
+              128,
+              10
+            ],
+            "bytes": 5120,
+            "mb": 0.0048828125
+          }
+        ],
+        "type_breakdown_mb": {
+          "Conv2d": 19.34375,
+          "MaxPool2d": 4.640625,
+          "Linear": 0.0361328125,
+          "Dropout": 0.03125
+        }
+      },
+      "inference_ms_per_image": 0.013354408500163117,
+      "epoch_reach_98": 2,
+      "epoch_reach_99": 8,
+      "loss_decay_rate": 0.014708675201303244,
+      "peak_memory_mb": 110.99072265625,
+      "memory_type": "gpu",
+      "confusion_matrix": [
+        [
+          976,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          1129,
+          1,
+          2,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1030,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1008,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          967,
+          0,
+          0,
+          1,
+          2,
+          11
+        ],
+        [
+          1,
+          0,
+          1,
+          5,
+          0,
+          883,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0,
+          1,
+          1,
+          3,
+          947,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          4,
+          0,
+          0,
+          0,
+          0,
+          1019,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          0,
+          1,
+          0,
+          1,
+          967,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          2,
+          3,
+          0,
+          2,
+          2,
+          997
+        ]
+      ],
+      "per_class_accuracy": [
+        99.59183673469387,
+        99.47136563876651,
+        99.8062015503876,
+        99.8019801980198,
+        98.4725050916497,
+        98.99103139013454,
+        98.8517745302714,
+        99.12451361867704,
+        99.28131416837782,
+        98.81070366699703
+      ],
+      "classification_metrics": {
+        "precision_per_class": [
+          0.9949031600407747,
+          0.9982316534040672,
+          0.9913378248315688,
+          0.9872673849167483,
+          0.995880535530381,
+          0.9910213243546577,
+          0.9978925184404637,
+          0.9951171875,
+          0.986734693877551,
+          0.9842053307008884
+        ],
+        "recall_per_class": [
+          0.9959183673469387,
+          0.9947136563876652,
+          0.998062015503876,
+          0.998019801980198,
+          0.984725050916497,
+          0.9899103139013453,
+          0.988517745302714,
+          0.9912451361867705,
+          0.9928131416837782,
+          0.9881070366699702
+        ],
+        "f1_per_class": [
+          0.9954105048444671,
+          0.9964695498676082,
+          0.9946885562530179,
+          0.9926144756277696,
+          0.9902713773681515,
+          0.9904655075715086,
+          0.9931830099632931,
+          0.99317738791423,
+          0.9897645854657113,
+          0.9861523244312562
+        ],
+        "support_per_class": [
+          980,
+          1135,
+          1032,
+          1010,
+          982,
+          892,
+          958,
+          1028,
+          974,
+          1009
+        ],
+        "macro_precision": 0.99225916135971,
+        "macro_recall": 0.9922032265879752,
+        "macro_f1": 0.9922197279307013,
+        "weighted_precision": 0.9923248696590755,
+        "weighted_recall": 0.9923,
+        "weighted_f1": 0.992301024952919
+      },
+      "noise_results": {
+        "gaussian_noise": {
+          "0.1": 99.19897151898734,
+          "0.2": 99.02096518987342,
+          "0.3": 98.77373417721519
+        },
+        "gaussian_blur": {
+          "0.5": 99.30775316455696,
+          "1.0": 98.46716772151899,
+          "1.5": 95.27294303797468
+        },
+        "salt_pepper": {
+          "0.05": 97.70569620253164,
+          "0.1": 92.33583860759494,
+          "0.2": 65.99090189873418
+        }
+      },
+      "memory_cleanup_proof": {
+        "before": {
+          "stage": "cleanup_before",
+          "timestamp": 41338.842229364,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 65.72314453125,
+          "cuda_reserved_mb": 122.0,
+          "cuda_active_mb": 65.72314453125,
+          "cuda_inactive_split_mb": 0.27685546875,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.0022693071209016393,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        },
+        "after": {
+          "stage": "cleanup_after",
+          "timestamp": 41339.014491704,
+          "rss_mb": 1667.01171875,
+          "device": "cuda",
+          "cuda_allocated_mb": 65.7216796875,
+          "cuda_reserved_mb": 66.0,
+          "cuda_active_mb": 65.7216796875,
+          "cuda_inactive_split_mb": 0.2783203125,
+          "cuda_non_releasable_mb": 0.0,
+          "cuda_fragmentation_ratio": 0.004216974431818182,
+          "cuda_peak_allocated_mb": 110.99072265625,
+          "cuda_peak_reserved_mb": 122.0
+        }
+      },
+      "memory_leak_detection": {
+        "detected": true,
+        "baseline_rss_mb": 1666.25390625,
+        "peak_rss_mb": 1667.01171875,
+        "cleanup_before_rss_mb": 1667.01171875,
+        "cleanup_after_rss_mb": 1667.01171875,
+        "rss_delta_mb": 0.7578125,
+        "cleanup_delta_rss_mb": 0.0,
+        "final_cuda_allocated_mb": 65.7216796875,
+        "final_cuda_reserved_mb": 66.0
+      }
+    }
+  ],
+  "repeated_summary": {
+    "mean_accuracy": 99.25171413502112,
+    "std_accuracy": 0.02283822267363974,
+    "best_accuracy": 99.27808544303798,
+    "worst_accuracy": 99.23852848101266
+  },
+  "repeated_metrics_summary": {
+    "test_accuracy": {
+      "mean": 99.25171413502112,
+      "std": 0.02283822267363974,
+      "min": 99.23852848101266,
+      "max": 99.27808544303798
+    },
+    "total_training_time": {
+      "mean": 55.84973179966619,
+      "std": 0.7732262551287468,
+      "min": 55.087538964995474,
+      "max": 56.63353829100379
+    },
+    "inference_ms_per_image": {
+      "mean": 0.01422930676684094,
+      "std": 0.000809945739755912,
+      "min": 0.013354408500163117,
+      "max": 0.01495298459994956
+    },
+    "peak_memory_mb": {
+      "mean": 110.99072265625,
+      "std": 0.0,
+      "min": 110.99072265625,
+      "max": 110.99072265625
+    }
+  },
+  "learning_rate_sensitivity": {
+    "0.01": {
+      "accuracy": {
+        "mean_accuracy": 98.53309599156118,
+        "std_accuracy": 0.2870152235105506,
+        "best_accuracy": 98.78362341772151,
+        "worst_accuracy": 98.21993670886076
+      },
+      "metrics": {
+        "test_accuracy": {
+          "mean": 98.53309599156118,
+          "std": 0.2870152235105506,
+          "min": 98.21993670886076,
+          "max": 98.78362341772151
+        },
+        "total_training_time": {
+          "mean": 55.92860106133352,
+          "std": 0.3799179886025562,
+          "min": 55.66112820600392,
+          "max": 56.363470983997104
+        },
+        "inference_ms_per_image": {
+          "mean": 0.01564050406620178,
+          "std": 0.005225643176844783,
+          "min": 0.01242471379955532,
+          "max": 0.02167009189943201
+        },
+        "peak_memory_mb": {
+          "mean": 110.99072265625,
+          "std": 0.0,
+          "min": 110.99072265625,
+          "max": 110.99072265625
+        }
+      }
+    },
+    "0.001": {
+      "accuracy": {
+        "mean_accuracy": 99.26489978902953,
+        "std_accuracy": 0.06584580813369592,
+        "best_accuracy": 99.30775316455696,
+        "worst_accuracy": 99.18908227848101
+      },
+      "metrics": {
+        "test_accuracy": {
+          "mean": 99.26489978902953,
+          "std": 0.06584580813369592,
+          "min": 99.18908227848101,
+          "max": 99.30775316455696
+        },
+        "total_training_time": {
+          "mean": 55.356046698669765,
+          "std": 0.2731972307567556,
+          "min": 55.06394349600305,
+          "max": 55.605265718004375
+        },
+        "inference_ms_per_image": {
+          "mean": 0.016241140566853576,
+          "std": 0.004389691451142056,
+          "min": 0.01231375700008357,
+          "max": 0.020979924200219102
+        },
+        "peak_memory_mb": {
+          "mean": 110.99072265625,
+          "std": 0.0,
+          "min": 110.99072265625,
+          "max": 110.99072265625
+        }
+      }
+    },
+    "0.0001": {
+      "accuracy": {
+        "mean_accuracy": 98.62539556962025,
+        "std_accuracy": 0.1032467020264077,
+        "best_accuracy": 98.69462025316456,
+        "worst_accuracy": 98.5067246835443
+      },
+      "metrics": {
+        "test_accuracy": {
+          "mean": 98.62539556962025,
+          "std": 0.1032467020264077,
+          "min": 98.5067246835443,
+          "max": 98.69462025316456
+        },
+        "total_training_time": {
+          "mean": 55.287171705667184,
+          "std": 0.3738679244557997,
+          "min": 55.064350038002885,
+          "max": 55.718801376002375
+        },
+        "inference_ms_per_image": {
+          "mean": 0.01545085059988196,
+          "std": 0.0006477169739607174,
+          "min": 0.014941272800206207,
+          "max": 0.01617975459957961
+        },
+        "peak_memory_mb": {
+          "mean": 110.99072265625,
+          "std": 0.0,
+          "min": 110.99072265625,
+          "max": 110.99072265625
+        }
+      }
+    }
+  },
+  "determinism_test": {
+    "same_seed_run1_accuracy": 99.23852848101266,
+    "same_seed_run2_accuracy": 99.23852848101266,
+    "accuracy_identical": true,
+    "loss_curve_identical": true
+  }
+}

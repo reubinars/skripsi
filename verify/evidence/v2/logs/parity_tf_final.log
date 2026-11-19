@@ -1,0 +1,83 @@
+WARNING:tensorflow:5 out of the last 5 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x764fa87be520> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:6 out of the last 6 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x764fa874a980> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+==============================================================================
+ARSITEKTUR: lenet5
+==============================================================================
+Parameter : PyTorch 61,706 | Keras terlatih 61,706
+Pemasangan lapisan memakai NAMA untuk seluruh 5 lapisan.
+Bobot awal kanonik pada Keras: maks |selisih| terhadap .npz = 0.000e+00
+Bobot PyTorch berhasil disuntikkan ke model Keras.
+
+lapisan PyTorch       lapisan Keras       aktivasi  maks |selisih|  status
+------------------------------------------------------------------------------
+conv1                 conv1               tanh           2.384e-07  ok
+conv2                 conv2               tanh           1.490e-07  ok
+conv3                 conv3               tanh           1.341e-07  ok
+fc1                   fc1                 tanh           5.960e-08  ok
+fc2                   fc2                 softmax        2.235e-08  ok
+------------------------------------------------------------------------------
+Logit dipusatkan             maks |selisih| = 2.980e-07   (ambang 1e-05)
+Probabilitas keluaran        maks |selisih| = 2.235e-08   prediksi sama 8/8
+
+HASIL: SEPADAN. Kedua model menghitung fungsi yang sama.
+==============================================================================
+ARSITEKTUR: custom (varian V0)
+==============================================================================
+Parameter : PyTorch 315,146 | Keras terlatih 315,146
+Pemasangan lapisan memakai NAMA untuk seluruh 4 lapisan.
+Bobot awal kanonik pada Keras: maks |selisih| terhadap .npz = 0.000e+00
+Bobot PyTorch berhasil disuntikkan ke model Keras.
+
+lapisan PyTorch       lapisan Keras       aktivasi  maks |selisih|  status
+------------------------------------------------------------------------------
+conv1                 conv1               relu           0.000e+00  ok
+conv2                 conv2               relu           4.470e-07  ok
+fc1                   fc1                 relu           3.427e-07  ok
+fc2                   fc2                 softmax        2.980e-08  ok
+------------------------------------------------------------------------------
+Logit dipusatkan             maks |selisih| = 3.874e-07   (ambang 1e-05)
+Probabilitas keluaran        maks |selisih| = 2.980e-08   prediksi sama 8/8
+
+HASIL: SEPADAN. Kedua model menghitung fungsi yang sama.
+==============================================================================
+ARSITEKTUR: resnet8
+==============================================================================
+Parameter : PyTorch 77,754 | Keras terlatih 77,754
+  BatchNorm epsilon  : PyTorch 1e-05 | Keras 1e-05
+  BatchNorm momentum : PyTorch 0.1 | Keras 0.9  (setara PyTorch 0.1)
+Pemasangan lapisan memakai NAMA untuk seluruh 19 lapisan.
+Bobot awal kanonik pada Keras: maks |selisih| terhadap .npz = 0.000e+00
+Bobot PyTorch berhasil disuntikkan ke model Keras.
+
+lapisan PyTorch       lapisan Keras       aktivasi  maks |selisih|  status
+------------------------------------------------------------------------------
+conv                  conv                linear         4.470e-08  ok
+bn                    bn                  linear         2.384e-07  ok
+block1.conv1          block1_conv1        linear         3.576e-07  ok
+block1.bn1            block1_bn1          linear         4.768e-07  ok
+block1.conv2          block1_conv2        linear         7.153e-07  ok
+block1.bn2            block1_bn2          linear         8.941e-07  ok
+block2.conv1          block2_conv1        linear         7.749e-07  ok
+block2.bn1            block2_bn1          linear         1.311e-06  ok
+block2.conv2          block2_conv2        linear         1.669e-06  ok
+block2.bn2            block2_bn2          linear         1.907e-06  ok
+block2.proj.0         block2_proj_0       linear         6.258e-07  ok
+block2.proj.1         block2_proj_1       linear         7.451e-07  ok
+block3.conv1          block3_conv1        linear         1.550e-06  ok
+block3.bn1            block3_bn1          linear         1.907e-06  ok
+block3.conv2          block3_conv2        linear         3.576e-06  ok
+block3.bn2            block3_bn2          linear         4.530e-06  ok
+block3.proj.0         block3_proj_0       linear         1.192e-06  ok
+block3.proj.1         block3_proj_1       linear         1.431e-06  ok
+fc                    fc                  softmax        6.706e-08  ok
+------------------------------------------------------------------------------
+Logit dipusatkan             maks |selisih| = 7.153e-07   (ambang 1e-05)
+Probabilitas keluaran        maks |selisih| = 6.706e-08   prediksi sama 8/8
+
+HASIL: SEPADAN. Kedua model menghitung fungsi yang sama.
+
+==============================================================================
+RINGKASAN  (tensorflow 2.21.0, toleransi 1e-05)
+  lenet5    : SEPADAN
+  custom    : SEPADAN
+  resnet8   : SEPADAN

@@ -1,0 +1,15 @@
+==============================================================================
+LANGKAH 3 — satu run pendek (1 epoch) di ketiga lengan, loss epoch pertama harus berdekatan dalam 0.001
+==============================================================================
+arsitektur       pt_loop     tf_tape      tf_fit     rentang  status
+------------------------------------------------------------------------------
+lenet5          0.392510    0.392576    0.392576    6.67e-05  LULUS
+custom          0.235612    0.236359    0.236360    7.48e-04  LULUS
+resnet8         0.518752    0.519311    0.519312    5.60e-04  LULUS
+------------------------------------------------------------------------------
+Catatan: varian custom diuji dengan --disable-dropout karena masker dropout
+  dibangkitkan RNG masing-masing framework dan memang tidak dapat disamakan.
+
+==============================================================================
+RINGKASAN GERBANG
+  Langkah 3: LULUS

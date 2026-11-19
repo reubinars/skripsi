@@ -1,0 +1,4 @@
+{
+  "torch": "/absolute/path/to/torch-env/bin/python",
+  "tf": "/absolute/path/to/tensor-env/bin/python"
+}

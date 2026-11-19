@@ -1,0 +1,19 @@
+==============================================================================
+LANGKAH 5 — checksum larik terdegradasi harus sama di ketiga lengan
+==============================================================================
+kondisi                 pt_loop           tf_tape           tf_fit            status
+------------------------------------------------------------------------------
+clean                   dba9cc15a0f7cd5b  dba9cc15a0f7cd5b  dba9cc15a0f7cd5b  sama
+gaussian_blur_0.5       b2013810427bbc36  b2013810427bbc36  b2013810427bbc36  sama
+gaussian_blur_1         abe02c0da414fef6  abe02c0da414fef6  abe02c0da414fef6  sama
+gaussian_blur_1.5       2cf4942577a060e9  2cf4942577a060e9  2cf4942577a060e9  sama
+gaussian_noise_0.1      287b8f7be66d33b9  287b8f7be66d33b9  287b8f7be66d33b9  sama
+gaussian_noise_0.2      fb4aa73f9f006c4f  fb4aa73f9f006c4f  fb4aa73f9f006c4f  sama
+gaussian_noise_0.3      79947c6e34ad5e72  79947c6e34ad5e72  79947c6e34ad5e72  sama
+salt_pepper_0.05        4a3633ef26c8c8c4  4a3633ef26c8c8c4  4a3633ef26c8c8c4  sama
+salt_pepper_0.1         3124e38e1a8a9275  3124e38e1a8a9275  3124e38e1a8a9275  sama
+salt_pepper_0.2         9c5ae282217441a1  9c5ae282217441a1  9c5ae282217441a1  sama
+
+==============================================================================
+RINGKASAN GERBANG
+  Langkah 5: LULUS

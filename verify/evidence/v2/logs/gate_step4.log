@@ -1,0 +1,18 @@
+==============================================================================
+LANGKAH 4 — determinisme: dua run seed identik, toleransi 1e-08
+==============================================================================
+lengan    arsitektur     |d akurasi|   maks |d loss|  kurva sama  status
+------------------------------------------------------------------------------
+pt_loop   lenet5            0.00e+00        0.00e+00          ya  LULUS
+pt_loop   custom            0.00e+00        0.00e+00          ya  LULUS
+pt_loop   resnet8           0.00e+00        0.00e+00          ya  LULUS
+tf_tape   lenet5            0.00e+00        0.00e+00          ya  LULUS
+tf_tape   custom            0.00e+00        0.00e+00          ya  LULUS
+tf_tape   resnet8           0.00e+00        0.00e+00          ya  LULUS
+tf_fit    lenet5            0.00e+00        0.00e+00          ya  LULUS
+tf_fit    custom            0.00e+00        0.00e+00          ya  LULUS
+tf_fit    resnet8           0.00e+00        0.00e+00          ya  LULUS
+
+==============================================================================
+RINGKASAN GERBANG
+  Langkah 4: LULUS

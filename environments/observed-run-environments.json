@@ -1,0 +1,80 @@
+[
+  {
+    "example_run": "results_v2/mnist_tf_fit_custom_V7_128_matched_0_tahap0.json",
+    "environment": {
+      "hostname": "LAPTOP-FBJ5M5NL",
+      "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "python": "3.11.15",
+      "processor": "x86_64",
+      "cpu_count": 12,
+      "waktu_mulai": "2026-08-21T15:22:37+0700",
+      "waktu_mulai_unix": 1787300557.3594415,
+      "numpy": "2.4.4",
+      "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "driver_version": "610.74",
+      "gpu_memory_total": "6144 MiB",
+      "pci_bus_id": "00000000:01:00.0",
+      "framework": "tensorflow",
+      "framework_version": "2.21.0",
+      "keras_version": "3.14.0",
+      "cuda_version": "12.5.1",
+      "cudnn_version": "9",
+      "device": "/GPU:0",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "op_determinism": true,
+      "memory_growth": true
+    }
+  },
+  {
+    "example_run": "results_v2/mnist_tf_tape_resnet8_base_128_matched_0.json",
+    "environment": {
+      "hostname": "LAPTOP-FBJ5M5NL",
+      "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "python": "3.11.15",
+      "processor": "x86_64",
+      "cpu_count": 12,
+      "waktu_mulai": "2026-08-22T07:52:03+0700",
+      "waktu_mulai_unix": 1787359923.6144166,
+      "numpy": "2.4.4",
+      "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "driver_version": "610.74",
+      "gpu_memory_total": "6144 MiB",
+      "pci_bus_id": "00000000:01:00.0",
+      "framework": "tensorflow",
+      "framework_version": "2.21.0",
+      "keras_version": "3.14.0",
+      "cuda_version": "12.5.1",
+      "cudnn_version": "9",
+      "device": "/GPU:0",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "op_determinism": true,
+      "memory_growth": true
+    }
+  },
+  {
+    "example_run": "results_v2/mnist_pt_loop_custom_V0_32_matched_4.json",
+    "environment": {
+      "hostname": "LAPTOP-FBJ5M5NL",
+      "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "python": "3.11.15",
+      "processor": "x86_64",
+      "cpu_count": 12,
+      "waktu_mulai": "2026-08-22T17:14:32+0700",
+      "waktu_mulai_unix": 1787393672.4026253,
+      "numpy": "2.4.3",
+      "gpu_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "driver_version": "610.74",
+      "gpu_memory_total": "6144 MiB",
+      "pci_bus_id": "00000000:01:00.0",
+      "framework": "pytorch",
+      "framework_version": "2.5.1+cu121",
+      "cuda_version": "12.1",
+      "cudnn_version": 90100,
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "cudnn_deterministic": true,
+      "cudnn_benchmark": false,
+      "cublas_workspace_config": ":4096:8"
+    }
+  }
+]

@@ -1,0 +1,42 @@
+==============================================================================
+ARSITEKTUR: resnet8
+==============================================================================
+Parameter : PyTorch 77,754 | Keras terlatih 77,754
+  BatchNorm epsilon  : PyTorch 1e-05 | Keras 0.001
+  BatchNorm momentum : PyTorch 0.1 | Keras 0.99  (setara PyTorch 0.01)
+    !! epsilon BERBEDA — memengaruhi seluruh aktivasi ternormalisasi
+    !! momentum TIDAK setara setelah konversi konvensi
+Pemasangan lapisan memakai NAMA untuk seluruh 19 lapisan.
+Bobot awal kanonik pada Keras: maks |selisih| terhadap .npz = 0.000e+00
+Bobot PyTorch berhasil disuntikkan ke model Keras.
+
+lapisan PyTorch       lapisan Keras       aktivasi  maks |selisih|  status
+------------------------------------------------------------------------------
+conv                  conv                linear         4.470e-08  ok
+bn                    bn                  linear         1.348e-03  GAGAL
+block1.conv1          block1_conv1        linear         5.069e-04  GAGAL
+block1.bn1            block1_bn1          linear         2.894e-03  GAGAL
+block1.conv2          block1_conv2        linear         2.275e-03  GAGAL
+block1.bn2            block1_bn2          linear         2.632e-03  GAGAL
+block2.conv1          block2_conv1        linear         2.152e-03  GAGAL
+block2.bn1            block2_bn1          linear         3.613e-03  GAGAL
+block2.conv2          block2_conv2        linear         2.482e-03  GAGAL
+block2.bn2            block2_bn2          linear         4.895e-03  GAGAL
+block2.proj.0         block2_proj_0       linear         2.829e-03  GAGAL
+block2.proj.1         block2_proj_1       linear         3.522e-03  GAGAL
+block3.conv1          block3_conv1        linear         3.212e-03  GAGAL
+block3.bn1            block3_bn1          linear         5.348e-03  GAGAL
+block3.conv2          block3_conv2        linear         6.122e-03  GAGAL
+block3.bn2            block3_bn2          linear         1.032e-02  GAGAL
+block3.proj.0         block3_proj_0       linear         3.546e-03  GAGAL
+block3.proj.1         block3_proj_1       linear         8.138e-03  GAGAL
+fc                    fc                  softmax        7.785e-04  GAGAL
+------------------------------------------------------------------------------
+Logit dipusatkan             maks |selisih| = 3.492e-03   (ambang 1e-05)
+Probabilitas keluaran        maks |selisih| = 7.785e-04   prediksi sama 8/8
+
+HASIL: TIDAK SEPADAN. Divergensi pertama pada 'bn'.
+
+==============================================================================
+RINGKASAN  (tensorflow 2.21.0, toleransi 1e-05)
+  resnet8   : TIDAK SEPADAN
