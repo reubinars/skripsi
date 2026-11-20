@@ -108,3 +108,9 @@
 !/tf_side/*.py
 !/torch_side/*.py
 !/results_v2/mnist_*.json
+!/README.md
+!/demo/
+!/demo/tools/
+!/demo/README.md
+!/demo/__init__.py
+!/demo/tools/*.py
